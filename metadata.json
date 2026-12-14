@@ -1,0 +1,6 @@
+{
+  "name": "PAZANDA · Ayollar Oshxonasi",
+  "description": "Ayollar oshxonasi uchun cho‘yan tovada pishirilgan mayin pankeyklar, tabiiy siroplar va animatsiyali pishirish darsligi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
